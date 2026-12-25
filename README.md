@@ -1,16 +1,35 @@
-## Hi there 👋
 
-<!--
-**vimalraj-codes/vimalraj-codes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi there, I'm Vimal Raj! 👋
 
-Here are some ideas to get you started:
+### 💻 Aspiring Software Developer | B.E. Computer Science and Engineering
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm passionate about building practical software solutions and exploring new technologies.
+
+- 🎓 Final-year Computer Science Engineering student
+- 💡 Interested in Software Development and Full-Stack Development
+- 🌱 Continuously learning and improving my programming skills
+- 🛠️ Exploring Python, Java and MySQL
+- 🚀 Focused on building real-world projects and solving problems
+
+### 🧰 Technical Skills
+
+- **Programming Languages:** Python, Java
+- **Database:** MySQL
+- **Development:** Full-Stack Development
+- **Interests:** Software Engineering, Problem Solving
+
+### 🎯 Current Goals
+
+- Build practical software development projects
+- Strengthen programming and problem-solving skills
+- Learn modern development technologies
+- Grow as a Software Developer
+
+### 📫 Connect With Me
+
+- GitHub: [vimalraj-codes](https://github.com/vimalraj-codes)
+
+---
+
+⭐ Thanks for visiting my profile!
+
