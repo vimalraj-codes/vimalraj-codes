@@ -11,12 +11,21 @@ I'm passionate about building practical software solutions and exploring new tec
 - 🛠️ Exploring Python, Java and MySQL
 - 🚀 Focused on building real-world projects and solving problems
 
-### 🧰 Technical Skills
 
-- **Programming Languages:** Python, Java
-- **Database:** MySQL
-- **Development:** Full-Stack Development
+### 🛠️ Technical Skills
+
+- **Programming Languages:** 
+  ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+  ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+
+- **Database:** 
+  ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+- **Development:** 
+  ![Full Stack](https://img.shields.io/badge/Full--Stack_Development-6DB33F?style=flat-square)
+
 - **Interests:** Software Engineering, Problem Solving
+
 
 ### 🎯 Current Goals
 
