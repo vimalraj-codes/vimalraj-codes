@@ -28,7 +28,7 @@ I'm passionate about building practical software solutions and exploring new tec
 
 
 ### 🎯 Current Goals
-
+                      
 - Build practical software development projects
 - Strengthen programming and problem-solving skills
 - Learn modern development technologies
@@ -39,6 +39,16 @@ I'm passionate about building practical software solutions and exploring new tec
 - GitHub: [vimalraj-codes](https://github.com/vimalraj-codes)
 
 ---
+
+
+---
+
+### 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=vimalraj-codes&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=vimalraj-codes&layout=compact&theme=tokyonight)
+
 
 ⭐ Thanks for visiting my profile!
 
